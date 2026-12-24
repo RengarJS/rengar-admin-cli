@@ -3,7 +3,7 @@
 使用 Node.js 22.18+ 在终端创建 Rengar Admin 项目。
 
 ```sh
-pnpm create @rengarjs/rengar-admin
+pnpm create @rengarjs/rengar-admin@latest
 # 或
 npx @rengarjs/create-rengar-admin@latest
 # 或
@@ -17,7 +17,7 @@ pnpm dlx @rengarjs/create-rengar-admin@latest
 - 传入 `.` 使用当前目录作为根目录，跳过根目录提问。已有文件保持原样，项目目录重名时需改名。
 
 ```sh
-pnpm create @rengarjs/rengar-admin .
+pnpm create @rengarjs/rengar-admin@latest .
 ```
 
 例如使用上述命令选择 Naive UI、Element Plus 和 FastAPI，默认生成以下目录。
