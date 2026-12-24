@@ -1,6 +1,6 @@
 {
   "name": "@rengarjs/create-rengar-admin",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "packageManager": "pnpm@12.25.1",
   "description": "交互式创建 Rengar Admin 前后端项目",
   "type": "module",
