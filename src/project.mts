@@ -4,7 +4,7 @@ import { join } from 'node:path'
 import { downloadTemplate } from 'giget'
 
 export const frontend = [
-  { label: 'Naive UI', value: 'rengar-admin' },
+  { label: 'Naive UI', value: 'rengar-admin-naive' },
   { label: 'Element Plus', value: 'rengar-admin-element' },
   { label: 'Ant Design Vue Next', value: 'rengar-admin-antv-next' },
   { label: 'Shadcn Vue', value: 'rengar-admin-shadcn' },
@@ -12,7 +12,7 @@ export const frontend = [
 
 export const backend = [
   { label: 'NestJS', value: 'rengar-admin-nestjs' },
-  { label: 'FastAPI', value: 'rengar-admin-python' },
+  { label: 'FastAPI', value: 'rengar-admin-fastapi' },
   { label: 'Spring Boot', value: 'rengar-admin-springboot' },
 ]
 

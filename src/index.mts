@@ -59,7 +59,7 @@ async function main() {
     const isBackend = backend.some(item => item.value === repo)
     const commands = ['cd ' + join(root, dir)]
     if (isBackend) commands.push('# 首次启动请先按 README.md 配置数据库、Redis 并完成初始化')
-    if (repo === 'rengar-admin-python') commands.push('uv sync --locked', 'uv run dev')
+    if (repo === 'rengar-admin-fastapi') commands.push('uv sync --locked', 'uv run dev')
     else if (repo === 'rengar-admin-springboot') commands.push('./mvnw spring-boot:run')
     else commands.push('pnpm install', 'pnpm dev')
     p.note(commands.join('\n'), isBackend ? '启动后端' : '启动前端')

@@ -24,9 +24,9 @@ pnpm create @rengarjs/rengar-admin .
 
 ```text
 ./
-├── rengar-admin/
+├── rengar-admin-naive/
 ├── rengar-admin-element/
-└── rengar-admin-python/
+└── rengar-admin-fastapi/
 ```
 
 脚手架从 GitHub 下载默认分支源码，移除各模板根目录的 `.git`，保留 `.gitignore` 和当前目录已有的 Git 仓库。脚手架不覆盖已有目录，不自动安装依赖。前后端请分别从执行脚手架的目录打开终端，按提示启动。首次启动后端前请参考对应 README 完成环境配置和数据库初始化。
