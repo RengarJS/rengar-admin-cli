@@ -1,11 +1,11 @@
 {
-  "name": "@rengarjs/rengar-admin-cli",
+  "name": "@rengarjs/create-rengar-admin",
   "version": "0.0.1",
   "packageManager": "pnpm@12.25.1",
   "description": "交互式创建 Rengar Admin 前后端项目",
   "type": "module",
   "bin": {
-    "rengar-admin": "./dist/index.mjs"
+    "create-rengar-admin": "./dist/index.mjs"
   },
   "files": [
     "dist"

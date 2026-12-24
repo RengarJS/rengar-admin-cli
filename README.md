@@ -1,11 +1,13 @@
-# @rengarjs/rengar-admin-cli
+# @rengarjs/create-rengar-admin
 
 使用 Node.js 22.18+ 在终端创建 Rengar Admin 项目。
 
 ```sh
-npx @rengarjs/rengar-admin-cli@latest
+pnpm create @rengarjs/rengar-admin
 # 或
-pnpm dlx @rengarjs/rengar-admin-cli@latest
+npx @rengarjs/create-rengar-admin@latest
+# 或
+pnpm dlx @rengarjs/create-rengar-admin@latest
 ```
 
 用方向键选择模板，回车确认，Ctrl+C 取消。项目名称预填 GitHub 仓库名，可以直接编辑。名称只影响本地目录，保留模板内部的包名和配置。
