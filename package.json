@@ -1,0 +1,33 @@
+{
+  "name": "@rengarjs/rengar-admin-cli",
+  "version": "0.0.1",
+  "packageManager": "pnpm@12.25.1",
+  "description": "交互式创建 Rengar Admin 前后端项目",
+  "type": "module",
+  "bin": {
+    "rengar-admin": "./dist/index.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "node src/index.mts",
+    "build": "tsc",
+    "test": "pnpm run build && node --test test/*.test.js",
+    "prepack": "pnpm run build"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.9.0",
+    "giget": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}
